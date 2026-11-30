@@ -1,4 +1,2 @@
-Employee Name: Bhavishya vashishtha 
-Enrollment No: A26BSCAIU0015
-Department : B.SC. Artificial Intelligence 
-Salary : 30000
+Employee Name : Bhavishya Vashishtha 
+Employee
